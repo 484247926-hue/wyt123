@@ -1,0 +1,664 @@
+2025-11-27 18:13:57,009 - INFO - 创建实验目录: D:\AlgoScheduler\algo_new\exp_20251127_181357
+2025-11-27 18:13:57,010 - INFO - 正在进行特征工程...
+2025-11-27 18:13:57,021 - INFO - 特征工程完成，生成 366 个特征
+2025-11-27 18:13:57,029 - INFO - 生成了 366 个房间入住特征
+2025-11-27 18:13:57,037 - INFO - 生成了 366 个房间离店特征
+2025-11-27 18:13:57,042 - INFO - [提示] t+0预测将在数据准备阶段查询target_date（captureDate当天）的真实入住量
+2025-11-27 18:13:57,042 - INFO - 添加入住和离店的复合特征...
+2025-11-27 18:13:57,049 - WARNING - roomArrivals_0包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,061 - WARNING - roomArrivals_1包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,074 - WARNING - roomArrivals_2包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,087 - WARNING - roomArrivals_3包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,098 - WARNING - roomArrivals_4包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,109 - WARNING - roomArrivals_5包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,121 - WARNING - roomArrivals_6包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,131 - WARNING - roomArrivals_7包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,145 - WARNING - roomArrivals_8包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,157 - WARNING - roomArrivals_9包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,168 - WARNING - roomArrivals_10包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,179 - WARNING - roomArrivals_11包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,192 - WARNING - roomArrivals_12包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,205 - WARNING - roomArrivals_13包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,216 - WARNING - roomArrivals_14包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,227 - WARNING - roomArrivals_15包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,239 - WARNING - roomArrivals_16包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,251 - WARNING - roomArrivals_17包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,262 - WARNING - roomArrivals_18包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,274 - WARNING - roomArrivals_19包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,286 - WARNING - roomArrivals_20包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,297 - WARNING - roomArrivals_21包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,310 - WARNING - roomArrivals_22包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,322 - WARNING - roomArrivals_23包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,334 - WARNING - roomArrivals_24包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,345 - WARNING - roomArrivals_25包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,356 - WARNING - roomArrivals_26包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,368 - WARNING - roomArrivals_27包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,379 - WARNING - roomArrivals_28包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,391 - WARNING - roomArrivals_29包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,404 - WARNING - roomArrivals_30包含0值，将被替换为1以避免除零错误
+2025-11-27 18:13:57,411 - INFO - 添加了 124 个入住和离店复合特征
+2025-11-27 18:13:57,411 - INFO - 将添加调休工作日特征并进行重采样，以提高调休日在模型中的重要性
+2025-11-27 18:13:57,548 - INFO - 特征数据已保存至: D:\AlgoScheduler\algo_new\exp_20251127_181357\features\feature_data.csv
+2025-11-27 18:13:57,548 - INFO - 
+==================================================
+2025-11-27 18:13:57,548 - INFO - 开始构建统一模型训练数据集
+2025-11-27 18:13:57,548 - INFO - ==================================================
+
+2025-11-27 18:13:57,548 - INFO - 
+==================================================
+2025-11-27 18:13:57,548 - INFO - [两阶段预测] 步骤1: 生成初步预测 y_pred0
+2025-11-27 18:13:57,548 - INFO - ==================================================
+
+2025-11-27 18:13:57,549 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 18:13:57,549 - INFO - 检测到训练模式
+2025-11-27 18:13:57,549 - INFO - 正在准备训练数据，预测未来 0 天...
+2025-11-27 18:13:57,552 - INFO - t+0训练：查询target_date（captureDate当天）的真实入住量...
+2025-11-27 18:13:58,143 - INFO - 批量查询成功，获取 249/249 条真实入住量数据
+2025-11-27 18:13:58,144 - INFO - t+0训练，成功获取 249/249 条target_date的真实入住量
+2025-11-27 18:13:58,148 - INFO - 开始添加增强时间特征...
+2025-11-27 18:13:58,154 - INFO - 开始增强时间特征，添加调休工作日信息...
+2025-11-27 18:13:58,242 - INFO - 时间特征增强完成，共添加 13 个新特征
+2025-11-27 18:13:58,242 - INFO - 新增特征包括: 调休工作日、实际工作日、实际周末、非工作日等
+2025-11-27 18:13:58,242 - INFO - 数据集中共有 3 个调休工作日 (占比 1.20%)
+2025-11-27 18:13:58,243 - INFO - 基础时间特征添加完成，共添加 -1179 个基础时间特征
+2025-11-27 18:13:58,243 - INFO - 开始添加今年与去年同期预订进度对比特征...
+2025-11-27 18:13:58,243 - WARNING - 未找到有效的roomsSold_x与prev_year_booking_progress_day_x特征对，跳过今年与去年同期进度对比特征
+2025-11-27 18:13:58,245 - INFO - 执行最终数据验证...
+2025-11-27 18:13:58,251 - INFO - 删除了 0 行包含缺失值或无穷大值的数据...
+2025-11-27 18:13:58,254 - INFO - 数据验证完成，最终数据集大小: 249行, 41列
+2025-11-27 18:13:58,254 - INFO - 最终使用的特征列表 (38个特征):
+2025-11-27 18:13:58,256 - INFO - 构造的目标变量y描述统计: 
+count    249.000000
+mean     351.658635
+std      125.385084
+min      102.000000
+25%      243.000000
+50%      360.000000
+75%      473.000000
+max      533.000000
+Name: y, dtype: float64
+2025-11-27 18:13:58,256 - INFO - 数据集大小: 249行, 41列
+2025-11-27 18:13:58,256 - INFO - 开始增强调休工作日特征识别...
+2025-11-27 18:13:58,256 - INFO - 数据集中共有 3 个调休工作日 (占比 1.20%)
+2025-11-27 18:13:58,282 - INFO - 转换前的字符串类型特征: ['target_holiday_name', 'target_related_holiday', 'target_workweek_pattern', 'target_adjustment_day_type', 'target_month_position', 'target_surrounding_workday_pattern', 'target_workday_pattern_detail']
+2025-11-27 18:13:58,291 - INFO - 转换额外的字符串特征: target_holiday_name
+2025-11-27 18:13:58,293 - INFO - 所有字符串类型特征已成功转换为数值型
+2025-11-27 18:13:58,294 - INFO - 调休工作日类型分布:
+2025-11-27 18:13:58,294 - INFO -   - 非调休日: 246 条记录 (98.80%)
+2025-11-27 18:13:58,294 - INFO -   - 节前调休: 3 条记录 (1.20%)
+2025-11-27 18:13:58,294 - INFO - 增强调休工作日特征完成，新增特征包括:
+2025-11-27 18:13:58,294 - INFO -   - 调休日类型（周六/周日）
+2025-11-27 18:13:58,294 - INFO -   - 调休日与节假日的距离
+2025-11-27 18:13:58,294 - INFO -   - 调休日与月初/月末的关系
+2025-11-27 18:13:58,294 - INFO -   - 调休日前后工作日模式细化特征
+2025-11-27 18:13:58,294 - INFO -   - 独热编码表示的类别特征
+2025-11-27 18:13:58,294 - INFO - 开始对调休工作日进行重采样，目标平衡比例: 15.0...
+2025-11-27 18:13:58,296 - INFO - 原始数据: 调休工作日 3 条记录，非调休工作日 246 条记录
+2025-11-27 18:13:58,296 - INFO - 原始调休工作日占比: 1.20%
+2025-11-27 18:13:58,336 - INFO - 移除SMOTE过采样的非数值列: ['captureDate', 'target_date', 'target_holiday_Labour Day', 'target_holiday_Spring Festival', 'target_holiday_无相关节假日', 'target_workweek_短工作周', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周六调休', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月中调休', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_Dragon Boat Festival', 'target_holiday_name_Labour Day', "target_holiday_name_New Year's Day", 'target_holiday_name_Spring Festival', 'target_holiday_name_Tomb-sweeping Day', 'target_holiday_name_非节假日']
+2025-11-27 18:13:58,336 - WARNING - 调休工作日样本过少(3<5)，无法使用SMOTE方法，将尝试其他方法
+2025-11-27 18:13:58,336 - INFO - 使用简单重复采样方法...
+2025-11-27 18:13:58,339 - INFO - 重采样后: 调休工作日 45 条记录，总记录 291 条
+2025-11-27 18:13:58,339 - INFO - 重采样后调休工作日占比: 15.46%
+2025-11-27 18:13:58,339 - INFO - 调休工作日特征增强和重采样完成，最终数据集大小: 291行
+2025-11-27 18:13:58,339 - INFO - 最终数据集包含 0 个统一特征: []
+2025-11-27 18:13:58,339 - INFO -   使用 expInitial 指数拟合模型生成 T+0 的初步预测 [历史窗口: 20天（短期，捕捉近期趋势）]...
+2025-11-27 18:13:58,342 - INFO -     [调试] 样本0: captureDate=2024-11-26, target_date=2024-11-26, T=0
+2025-11-27 18:13:58,343 - INFO -     [调试] pred_value=None, y_true=497.0
+2025-11-27 18:13:58,343 - INFO -     [调试] ⚠️ expInitial返回None，将使用回退策略
+2025-11-27 18:13:58,345 - INFO -     [调试] ⚠️ 没有找到历史OTB数据（occupancyDate=2024-11-26, captureDate<2024-11-26）
+2025-11-27 18:13:58,348 - INFO -     [调试] 样本1: captureDate=2024-11-27, target_date=2024-11-27, T=0
+2025-11-27 18:13:58,348 - INFO -     [调试] pred_value=None, y_true=389.0
+2025-11-27 18:13:58,348 - INFO -     [调试] ⚠️ expInitial返回None，将使用回退策略
+2025-11-27 18:13:58,350 - INFO -     [调试] ⚠️ 没有找到历史OTB数据（occupancyDate=2024-11-27, captureDate<2024-11-27）
+2025-11-27 18:13:58,353 - INFO -     [调试] 样本2: captureDate=2024-11-28, target_date=2024-11-28, T=0
+2025-11-27 18:13:58,353 - INFO -     [调试] pred_value=None, y_true=392.0
+2025-11-27 18:13:58,353 - INFO -     [调试] ⚠️ expInitial返回None，将使用回退策略
+2025-11-27 18:13:58,354 - INFO -     [调试] ⚠️ 没有找到历史OTB数据（occupancyDate=2024-11-28, captureDate<2024-11-28）
+2025-11-27 18:13:58,357 - INFO -     [调试] 样本3: captureDate=2024-11-29, target_date=2024-11-29, T=0
+2025-11-27 18:13:58,358 - INFO -     [调试] pred_value=None, y_true=506.0
+2025-11-27 18:13:58,358 - INFO -     [调试] ⚠️ expInitial返回None，将使用回退策略
+2025-11-27 18:13:58,359 - INFO -     [调试] ⚠️ 没有找到历史OTB数据（occupancyDate=2024-11-29, captureDate<2024-11-29）
+2025-11-27 18:13:58,363 - INFO -     [调试] 样本4: captureDate=2024-11-30, target_date=2024-11-30, T=0
+2025-11-27 18:13:58,363 - INFO -     [调试] pred_value=None, y_true=525.0
+2025-11-27 18:13:58,363 - INFO -     [调试] ⚠️ expInitial返回None，将使用回退策略
+2025-11-27 18:13:58,365 - INFO -     [调试] ⚠️ 没有找到历史OTB数据（occupancyDate=2024-11-30, captureDate<2024-11-30）
+2025-11-27 18:14:13,478 - INFO -   expInitial 生成完成: 291 个预测值 (成功率: 92.8%)
+2025-11-27 18:14:13,479 - INFO -      🔧 步骤2: 映射 [530, 1000] → [480, 536]
+2025-11-27 18:14:13,480 - INFO -         符合映射条件的值: 0/291 (0.0%)
+2025-11-27 18:14:13,480 - WARNING -         ⚠️ 没有值落在 [530, 1000] 范围内，跳过映射
+2025-11-27 18:14:13,480 - INFO -      🔧 步骤3: 最终截断到 [1, 536]
+2025-11-27 18:14:13,480 - INFO -         最终范围: [15.53, 525.00]
+2025-11-27 18:14:13,481 - INFO -   T+0: 生成 291 个初步预测值 (经处理), MAE=201.9687
+2025-11-27 18:14:13,481 - INFO -      y_pred0 范围: [15.53, 525.00], 均值: 152.43
+2025-11-27 18:14:13,481 - INFO -      ✅ 已完成: 硬截断到1000 + 映射[530,1000]→[480,536] + 最终截断到536
+2025-11-27 18:14:13,481 - INFO - ✅ 初步预测 y_pred0 生成完成，共 1 个预测天数
+2025-11-27 18:14:13,481 - INFO - 
+==================================================
+2025-11-27 18:14:13,481 - INFO - [两阶段预测] 步骤2: 基于 y_pred0 构建深度学习训练数据
+2025-11-27 18:14:13,481 - INFO - ==================================================
+
+2025-11-27 18:14:13,481 - INFO - 构造预测未来 0 天的训练数据（含 y_pred0 特征）...
+2025-11-27 18:14:13,481 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 18:14:13,481 - INFO - 检测到训练模式
+2025-11-27 18:14:13,481 - INFO - 正在准备训练数据，预测未来 0 天...
+2025-11-27 18:14:13,484 - INFO - t+0训练：查询target_date（captureDate当天）的真实入住量...
+2025-11-27 18:14:13,780 - INFO - 批量查询成功，获取 249/249 条真实入住量数据
+2025-11-27 18:14:13,781 - INFO - t+0训练，成功获取 249/249 条target_date的真实入住量
+2025-11-27 18:14:13,785 - INFO - 开始添加增强时间特征...
+2025-11-27 18:14:13,791 - INFO - 开始增强时间特征，添加调休工作日信息...
+2025-11-27 18:14:13,859 - INFO - 时间特征增强完成，共添加 13 个新特征
+2025-11-27 18:14:13,860 - INFO - 新增特征包括: 调休工作日、实际工作日、实际周末、非工作日等
+2025-11-27 18:14:13,860 - INFO - 数据集中共有 3 个调休工作日 (占比 1.20%)
+2025-11-27 18:14:13,860 - INFO - 基础时间特征添加完成，共添加 -1179 个基础时间特征
+2025-11-27 18:14:13,860 - INFO - 开始添加今年与去年同期预订进度对比特征...
+2025-11-27 18:14:13,861 - WARNING - 未找到有效的roomsSold_x与prev_year_booking_progress_day_x特征对，跳过今年与去年同期进度对比特征
+2025-11-27 18:14:13,862 - INFO - 执行最终数据验证...
+2025-11-27 18:14:13,865 - INFO - 删除了 0 行包含缺失值或无穷大值的数据...
+2025-11-27 18:14:13,867 - INFO - 数据验证完成，最终数据集大小: 249行, 41列
+2025-11-27 18:14:13,867 - INFO - 最终使用的特征列表 (38个特征):
+2025-11-27 18:14:13,868 - INFO - 构造的目标变量y描述统计: 
+count    249.000000
+mean     351.658635
+std      125.385084
+min      102.000000
+25%      243.000000
+50%      360.000000
+75%      473.000000
+max      533.000000
+Name: y, dtype: float64
+2025-11-27 18:14:13,869 - INFO - 数据集大小: 249行, 41列
+2025-11-27 18:14:13,869 - INFO - [两阶段预测] 添加 y_pred0 特征和 y_residual 目标到训练数据...
+2025-11-27 18:14:13,869 - WARNING -   y_pred0 长度 (291) != 样本数 (249)，进行对齐处理
+2025-11-27 18:14:13,869 - INFO -   y_pred0 已截断到 249 个值
+2025-11-27 18:14:13,869 - INFO -   🔧 [训练数据预处理] 对 y_pred0 进行硬截断 + 映射处理...
+2025-11-27 18:14:13,870 - INFO -   🛡️ [训练残差裁剪] 228/249 个样本的真实残差超出±50
+2025-11-27 18:14:13,871 - INFO -      原始残差范围: [0.00, 510.23]
+2025-11-27 18:14:13,871 - INFO -      裁剪后范围: [0.00, 50.00]
+2025-11-27 18:14:13,872 - INFO -   🎯 [弱化权重] 所有欠估计样本: 228/249 (权重=0.5 ⚡)
+2025-11-27 18:14:13,872 - INFO -      平均正残差: 50.00
+2025-11-27 18:14:13,874 - INFO -   📊 [残差方向统计] 过估计: 0/249 (0.0%, residual<0, weight=1)
+2025-11-27 18:14:13,874 - INFO -   📊 [残差方向统计] 欠估计: 228/249 (91.6%, residual>0, weight=0.5)
+2025-11-27 18:14:13,875 - INFO -   ✅ [权重设置] 负残差权重1，正残差权重0.5 (比例2:1，平衡修正)
+2025-11-27 18:14:13,875 - INFO -   🆕 [特征工程] 添加历史残差特征...
+2025-11-27 18:14:13,876 - INFO -   ✅ 已跳过历史残差滚动统计特征和pred0_ratio特征构造
+2025-11-27 18:14:13,877 - INFO -   📊 [诊断] y_true 统计: min=102.00, max=533.00, mean=351.66, std=125.39
+2025-11-27 18:14:13,877 - INFO -   📊 [诊断] y_pred0 统计: min=15.53, max=525.00, mean=153.33, std=119.73
+2025-11-27 18:14:13,878 - INFO -   📊 [诊断] y_residual (调整后) 统计: min=0.00, max=50.00, mean=45.78, std=13.92
+2025-11-27 18:14:13,879 - INFO -   🔍 [残差符号分布] 正残差: 228/249 (91.6%), 负残差: 0/249 (0.0%)
+2025-11-27 18:14:13,879 - WARNING -   ⚠️ 检测到残差系统性偏正（>70%为正），说明 y_pred0 普遍低估真实值
+2025-11-27 18:14:13,879 - WARNING -      这会导致模型学习到'向上修正'的模式，可能在高预测值场景下不合理
+2025-11-27 18:14:13,880 - INFO -   📊 极端残差: 0 个样本在 [0.00, 50.00] 之外
+2025-11-27 18:14:13,881 - INFO -   ✅ 【不裁剪】保留所有极端残差，增强模型学习大幅修正的能力
+2025-11-27 18:14:13,881 - INFO -   📌 架构说明:
+2025-11-27 18:14:13,881 - INFO -      - 特征 X: 仅真实特征 (rooms_target_*, 时间特征等)，不包含 y_pred0
+2025-11-27 18:14:13,881 - INFO -      - 训练目标 y: y_residual = y_true - y_pred0
+2025-11-27 18:14:13,882 - INFO -      - 模型学习: f(真实特征) → residual
+2025-11-27 18:14:13,882 - INFO -      - 最终预测: y_final = y_pred0 + model.predict(真实特征)
+2025-11-27 18:14:13,882 - INFO - 开始增强调休工作日特征识别...
+2025-11-27 18:14:13,882 - INFO - 数据集中共有 3 个调休工作日 (占比 1.20%)
+2025-11-27 18:14:13,905 - INFO - 转换前的字符串类型特征: ['target_holiday_name', 'target_related_holiday', 'target_workweek_pattern', 'target_adjustment_day_type', 'target_month_position', 'target_surrounding_workday_pattern', 'target_workday_pattern_detail']
+2025-11-27 18:14:13,913 - INFO - 转换额外的字符串特征: target_holiday_name
+2025-11-27 18:14:13,915 - INFO - 所有字符串类型特征已成功转换为数值型
+2025-11-27 18:14:13,915 - INFO - 调休工作日类型分布:
+2025-11-27 18:14:13,915 - INFO -   - 非调休日: 246 条记录 (98.80%)
+2025-11-27 18:14:13,915 - INFO -   - 节前调休: 3 条记录 (1.20%)
+2025-11-27 18:14:13,915 - INFO - 增强调休工作日特征完成，新增特征包括:
+2025-11-27 18:14:13,915 - INFO -   - 调休日类型（周六/周日）
+2025-11-27 18:14:13,915 - INFO -   - 调休日与节假日的距离
+2025-11-27 18:14:13,915 - INFO -   - 调休日与月初/月末的关系
+2025-11-27 18:14:13,915 - INFO -   - 调休日前后工作日模式细化特征
+2025-11-27 18:14:13,915 - INFO -   - 独热编码表示的类别特征
+2025-11-27 18:14:13,915 - INFO - 开始对调休工作日进行重采样，目标平衡比例: 15.0...
+2025-11-27 18:14:13,916 - INFO - 原始数据: 调休工作日 3 条记录，非调休工作日 246 条记录
+2025-11-27 18:14:13,916 - INFO - 原始调休工作日占比: 1.20%
+2025-11-27 18:14:13,917 - INFO - 移除SMOTE过采样的非数值列: ['captureDate', 'target_date', 'target_holiday_Labour Day', 'target_holiday_Spring Festival', 'target_holiday_无相关节假日', 'target_workweek_短工作周', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周六调休', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月中调休', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_Dragon Boat Festival', 'target_holiday_name_Labour Day', "target_holiday_name_New Year's Day", 'target_holiday_name_Spring Festival', 'target_holiday_name_Tomb-sweeping Day', 'target_holiday_name_非节假日']
+2025-11-27 18:14:13,917 - WARNING - 调休工作日样本过少(3<5)，无法使用SMOTE方法，将尝试其他方法
+2025-11-27 18:14:13,917 - INFO - 使用简单重复采样方法...
+2025-11-27 18:14:13,920 - INFO - 重采样后: 调休工作日 45 条记录，总记录 291 条
+2025-11-27 18:14:13,920 - INFO - 重采样后调休工作日占比: 15.46%
+2025-11-27 18:14:13,920 - INFO - 调休工作日特征增强和重采样完成，最终数据集大小: 291行
+2025-11-27 18:14:13,920 - INFO - 最终数据集包含 0 个统一特征: []
+2025-11-27 18:14:13,920 - INFO -   - 样本数: 291, y_pred0特征: True, y_residual目标: True
+2025-11-27 18:14:13,921 - INFO -   - 残差统计: mean=46.3918, std=12.9603
+2025-11-27 18:14:13,953 - INFO - 统一训练数据集构建完成，总样本数: 291
+2025-11-27 18:14:13,954 - INFO - 
+==================================================
+2025-11-27 18:14:13,954 - INFO - 开始训练统一模型
+2025-11-27 18:14:13,954 - INFO - ==================================================
+
+2025-11-27 18:14:13,954 - INFO - 
+测试模型: 1_CNN (预测天数: 全部)
+
+2025-11-27 18:14:13,954 - INFO - 🔹 y_pred0 不作为特征 (独立数据，仅用于最终修正)
+2025-11-27 18:14:13,954 - INFO - 🔹 y_residual 不作为特征 (可能作为训练目标)
+2025-11-27 18:14:13,956 - INFO - 🎯 [两阶段预测] 使用 y_residual (残差) 作为训练目标
+2025-11-27 18:14:13,956 - INFO -    y_residual 范围: [0.00, 50.00], mean=46.39, std=12.96
+2025-11-27 18:14:13,957 - WARNING - 警告: 删除剩余的非数值特征: ['target_holiday_Labour Day', 'target_holiday_Spring Festival', 'target_holiday_无相关节假日', 'target_workweek_短工作周', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周六调休', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月中调休', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_Dragon Boat Festival', 'target_holiday_name_Labour Day', "target_holiday_name_New Year's Day", 'target_holiday_name_Spring Festival', 'target_holiday_name_Tomb-sweeping Day', 'target_holiday_name_非节假日']
+2025-11-27 18:14:13,957 - INFO - 训练特征列: ['prediction_days', 'target_weekday', 'target_month', 'target_day', 'target_quarter', 'target_year', 'target_is_weekend', 'target_day_of_year', 'target_week_of_year', 'target_season', 'target_is_month_start', 'target_is_month_end', 'target_is_quarter_start', 'target_is_quarter_end', 'target_is_year_start', 'target_is_year_end', 'target_month_sin', 'target_month_cos', 'target_day_sin', 'target_day_cos', 'target_weekday_sin', 'target_weekday_cos', 'target_dayofyear_sin', 'target_dayofyear_cos', 'target_is_adjustment_workday', 'target_is_actual_workday', 'target_is_actual_weekend', 'target_is_non_workday', 'target_is_day_before_holiday', 'target_is_day_after_holiday', 'target_holiday_span', 'target_is_pre_holiday_adjustment', 'target_is_post_holiday_adjustment', 'target_consecutive_workdays', 'target_consecutive_rest_days', 'target_holiday_code', 'days_between', 'sample_weight', 'target_days_to_closest_holiday', 'target_adjustment_is_sunday', 'target_adjustment_is_saturday', 'target_adjustment_type', 'target_consecutive_holidays', 'target_adjustment_month_start', 'target_adjustment_month_end', 'target_related_holiday_code', 'target_workweek_pattern_code', 'target_pre_days_workday_count', 'target_post_days_workday_count', 'target_pre_days_holiday_count', 'target_post_days_holiday_count', 'target_pre_continuous_workdays', 'target_post_continuous_workdays', 'target_surrounding_pattern_code', 'target_adjustment_day_type_code', 'target_month_position_code', 'target_is_adjustment_in_pattern', 'target_holiday_name_code']
+2025-11-27 18:14:13,957 - INFO - 特征形状: (291, 58), 目标变量形状: (291,)
+2025-11-27 18:14:13,958 - INFO - 缺失值处理完成，数据已准备好用于训练
+2025-11-27 18:14:13,959 - INFO - 开始进行特征归一化...
+2025-11-27 18:14:13,959 - INFO - 特征顺序已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\_feature_order
+2025-11-27 18:14:13,962 - INFO - 特征归一化完成
+2025-11-27 18:14:13,962 - INFO - 📊 检测到样本权重列，权重统计: min=0.50, max=1.00, mean=0.54
+2025-11-27 18:14:13,963 - INFO - 训练集形状: (232, 57), 测试集形状: (59, 57)
+2025-11-27 18:14:13,964 - INFO - 使用设备: cpu
+2025-11-27 18:14:13,964 - INFO - 开始训练CNN模型，参数: {'hidden_sizes': [512, 256, 128], 'dropout': 0.1, 'lr': 0.001, 'batch_size': 32, 'epochs': 50}
+2025-11-27 18:14:13,964 - INFO - 🔧 [残差学习优化] 禁用StandardScaler，直接学习原始幅度的残差
+2025-11-27 18:14:13,964 - INFO -   📊 训练集残差统计: min=0.00, max=50.00, mean=45.47, std=14.38
+2025-11-27 18:14:13,965 - INFO -   📊 测试集残差统计: min=50.00, max=50.00, mean=50.00, std=0.00
+2025-11-27 18:14:13,966 - INFO - ✅ 使用样本权重，范围: [0.50, 1.00]
+2025-11-27 18:14:13,966 - INFO -    权重统计: mean=0.55, 高权重样本数=0/232
+2025-11-27 18:14:13,969 - INFO - 🔧 使用极致激进SmoothL1Loss（beta=0.01），疯狂鼓励学习大残差
+2025-11-27 18:14:15,460 - INFO - Epoch 1/50 - Train Loss: 22.844997, Val Loss: 50.039661
+2025-11-27 18:14:15,463 - INFO -   📊 [残差预测诊断] 前100个样本的residual_pred统计:
+2025-11-27 18:14:15,464 - INFO -      范围: [-0.27, 0.59]
+2025-11-27 18:14:15,464 - INFO -      均值: -0.10, 标准差: 0.12
+2025-11-27 18:14:15,464 - INFO - 新的最佳模型在epoch 0, 测试集loss: 50.0397
+2025-11-27 18:14:15,464 - INFO - Epoch [0/50], Train Loss: 22.8450, Val Loss: 50.0397 (标准化后的loss)
+2025-11-27 18:14:15,500 - INFO - 新的最佳模型在epoch 1, 测试集loss: 49.8442
+2025-11-27 18:14:15,535 - INFO - 新的最佳模型在epoch 2, 测试集loss: 49.6670
+2025-11-27 18:14:15,567 - INFO - 新的最佳模型在epoch 3, 测试集loss: 49.3955
+2025-11-27 18:14:15,607 - INFO - 新的最佳模型在epoch 4, 测试集loss: 49.2087
+2025-11-27 18:14:16,198 - INFO - 新的最佳模型在epoch 20, 测试集loss: 49.1736
+2025-11-27 18:14:16,199 - INFO - Epoch [20/50], Train Loss: 22.0216, Val Loss: 49.1736 (标准化后的loss)
+2025-11-27 18:14:16,233 - INFO - 新的最佳模型在epoch 21, 测试集loss: 49.1561
+2025-11-27 18:14:16,273 - INFO - 新的最佳模型在epoch 22, 测试集loss: 48.6865
+2025-11-27 18:14:16,384 - INFO - 新的最佳模型在epoch 25, 测试集loss: 48.5503
+2025-11-27 18:14:16,500 - INFO - 新的最佳模型在epoch 28, 测试集loss: 48.1785
+2025-11-27 18:14:16,726 - INFO - 新的最佳模型在epoch 34, 测试集loss: 47.3038
+2025-11-27 18:14:16,765 - INFO - 新的最佳模型在epoch 35, 测试集loss: 46.5146
+2025-11-27 18:14:16,886 - INFO - 新的最佳模型在epoch 38, 测试集loss: 45.9002
+2025-11-27 18:14:16,926 - INFO - 新的最佳模型在epoch 39, 测试集loss: 45.0767
+2025-11-27 18:14:16,964 - INFO - 新的最佳模型在epoch 40, 测试集loss: 43.8849
+2025-11-27 18:14:16,964 - INFO - Epoch [40/50], Train Loss: 20.0648, Val Loss: 43.8849 (标准化后的loss)
+2025-11-27 18:14:17,003 - INFO - 新的最佳模型在epoch 41, 测试集loss: 42.6824
+2025-11-27 18:14:17,044 - INFO - 新的最佳模型在epoch 42, 测试集loss: 42.6687
+2025-11-27 18:14:17,156 - INFO - 新的最佳模型在epoch 45, 测试集loss: 42.2036
+2025-11-27 18:14:17,192 - INFO - 新的最佳模型在epoch 46, 测试集loss: 38.9754
+2025-11-27 18:14:17,227 - INFO - 新的最佳模型在epoch 47, 测试集loss: 38.7559
+2025-11-27 18:14:17,295 - INFO - 加载最佳模型，最佳测试集loss: 38.7559
+2025-11-27 18:14:17,295 - INFO - 最终训练完成 - 最佳测试集Loss: 38.7559, 最后Train Loss: 18.7778, 最后Val Loss: 41.0457
+2025-11-27 18:14:17,298 - INFO - 检测到统一模型，开始按预测天数进行分层评估...
+2025-11-27 18:14:17,300 - INFO - T+0 模型指标 (样本数: 59):
+2025-11-27 18:14:17,300 - INFO -   - MAE: 40.2905, 归一化MAE: 0.0752
+2025-11-27 18:14:17,300 - INFO -   - RMSE: 40.3606, 归一化RMSE: 0.0753
+2025-11-27 18:14:17,300 - INFO -   - R²: 0.0000
+2025-11-27 18:14:17,300 - INFO -   - 房间占比准确率: 0.9248
+2025-11-27 18:14:17,301 - INFO - 统一模型整体加权平均指标:
+2025-11-27 18:14:17,301 - INFO -   - 加权平均MAE: 40.2905
+2025-11-27 18:14:17,301 - INFO -   - 加权平均RMSE: 40.3606
+2025-11-27 18:14:17,301 - INFO -   - 加权平均R²: 0.0000
+2025-11-27 18:14:17,301 - INFO -   - 加权平均房间占比准确率: 0.9248
+2025-11-27 18:14:17,301 - INFO - 模型 1_CNN 的参数: {'hidden_sizes': [512, 256, 128], 'dropout': 0.1, 'lr': 0.001, 'batch_size': 32, 'epochs': 50}
+2025-11-27 18:14:17,301 - INFO - 模型 1_CNN 评估指标:
+2025-11-27 18:14:17,301 - INFO -   - MAE: 40.2905, 归一化MAE: 0.0752
+2025-11-27 18:14:17,301 - INFO -   - RMSE: 40.3606, 归一化RMSE: 0.0753
+2025-11-27 18:14:17,301 - INFO -   - R²: 0.0000
+2025-11-27 18:14:17,302 - INFO -   - 房间占比准确率: 0.9248
+2025-11-27 18:14:17,303 - INFO - 已保存特征名称到 D:\AlgoScheduler\algo_new\exp_20251127_181357\features\feature_names_1_CNN.pkl, 共 57 个特征
+2025-11-27 18:14:17,306 - INFO - 最佳CNN模型已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\best_model_1_CNN.pth
+2025-11-27 18:14:17,307 - INFO - 特征缩放器已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\scaler_1_CNN.pkl
+2025-11-27 18:14:17,307 - INFO - 目标变量缩放器已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\y_scaler_1_CNN.pkl
+2025-11-27 18:14:17,307 - INFO - 统一模型分层评估完成，共生成 1 个分层指标
+2025-11-27 18:14:17,311 - INFO - 统一模型已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\unified_best_model.pkl
+2025-11-27 18:14:17,311 - INFO - 统一模型特征缩放器已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\models\unified_scaler.pkl
+2025-11-27 18:14:17,311 - INFO - 
+==================================================
+2025-11-27 18:14:17,311 - INFO - 训练完成，开始在验证集上进行评估
+2025-11-27 18:14:17,311 - INFO - ==================================================
+
+2025-11-27 18:14:17,311 - INFO - 开始加载数据文件: C:\Users\admin\Desktop\hotel_ota_data.xlsx
+2025-11-27 18:14:20,203 - INFO - 从默认工作表加载数据
+2025-11-27 18:14:20,321 - INFO - 过滤 hotel_id=1 的数据: 60981 行 -> 46932 行
+2025-11-27 18:14:20,321 - INFO - 原始数据加载完成，共 46932 行记录
+2025-11-27 18:14:20,322 - INFO - 数据时间范围: 2024-11-26 00:00:00 到 2025-11-26 00:00:00
+2025-11-27 18:14:20,325 - INFO - 数据三分划分 (基于split_date=2025-10-01, 验证集60天):
+2025-11-27 18:14:20,325 - INFO -   - 训练集: 35452 行
+2025-11-27 18:14:20,325 - INFO -     时间范围: 2024-11-26 00:00:00 到 2025-08-01 00:00:00
+2025-11-27 18:14:20,326 - INFO -     实际覆盖天数: 249 天
+2025-11-27 18:14:20,326 - INFO -   - 验证集: 7250 行 (split_date前60天)
+2025-11-27 18:14:20,326 - INFO -     时间范围: 2025-08-02 00:00:00 到 2025-09-30 00:00:00
+2025-11-27 18:14:20,326 - INFO -     实际覆盖天数: 60 天
+2025-11-27 18:14:20,326 - INFO -   - 测试集: 4230 行 (split_date及以后所有数据)
+2025-11-27 18:14:20,326 - INFO -     时间范围: 2025-10-01 00:00:00 到 2025-11-26 00:00:00
+2025-11-27 18:14:20,326 - INFO -     实际覆盖天数: 57 天
+2025-11-27 18:14:20,326 - INFO - 返回验证集数据
+2025-11-27 18:14:20,327 - INFO - 验证集加载成功，共 7250 行记录
+2025-11-27 18:14:20,327 - INFO - 正在进行特征工程...
+2025-11-27 18:14:20,331 - INFO - 特征工程完成，生成 153 个特征
+2025-11-27 18:14:20,334 - INFO - 生成了 153 个房间入住特征
+2025-11-27 18:14:20,338 - INFO - 生成了 153 个房间离店特征
+2025-11-27 18:14:20,340 - INFO - [提示] t+0预测将在数据准备阶段查询target_date（captureDate当天）的真实入住量
+2025-11-27 18:14:20,340 - INFO - 添加入住和离店的复合特征...
+2025-11-27 18:14:20,341 - WARNING - roomArrivals_0包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,344 - WARNING - roomArrivals_1包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,348 - WARNING - roomArrivals_2包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,351 - WARNING - roomArrivals_3包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,354 - WARNING - roomArrivals_4包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,358 - WARNING - roomArrivals_5包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,361 - WARNING - roomArrivals_6包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,364 - WARNING - roomArrivals_7包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,368 - WARNING - roomArrivals_8包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,371 - WARNING - roomArrivals_9包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,374 - WARNING - roomArrivals_10包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,377 - WARNING - roomArrivals_11包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,380 - WARNING - roomArrivals_12包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,384 - WARNING - roomArrivals_13包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,387 - WARNING - roomArrivals_14包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,390 - WARNING - roomArrivals_15包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,393 - WARNING - roomArrivals_16包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,397 - WARNING - roomArrivals_17包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,400 - WARNING - roomArrivals_18包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,404 - WARNING - roomArrivals_19包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,408 - WARNING - roomArrivals_20包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,411 - WARNING - roomArrivals_21包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,415 - WARNING - roomArrivals_22包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,419 - WARNING - roomArrivals_23包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,423 - WARNING - roomArrivals_24包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,427 - WARNING - roomArrivals_25包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,432 - WARNING - roomArrivals_26包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,435 - WARNING - roomArrivals_27包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,439 - WARNING - roomArrivals_28包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,442 - WARNING - roomArrivals_29包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,446 - WARNING - roomArrivals_30包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:20,448 - INFO - 添加了 124 个入住和离店复合特征
+2025-11-27 18:14:20,448 - INFO - 
+==================================================
+2025-11-27 18:14:20,448 - INFO - [验证集] 生成初步预测 y_pred0
+2025-11-27 18:14:20,448 - INFO - ==================================================
+
+2025-11-27 18:14:20,448 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 18:14:20,448 - INFO - 检测到推理模式
+2025-11-27 18:14:20,448 - INFO - 正在准备推理数据，预测未来 0 天...
+2025-11-27 18:14:20,449 - INFO - t+0：查询target_date（captureDate当天）的真实入住量...
+2025-11-27 18:14:20,787 - INFO - 批量查询成功，获取 60/60 条真实入住量数据
+2025-11-27 18:14:20,788 - INFO - t+0，成功获取 60/60 条target_date的真实入住量
+2025-11-27 18:14:20,791 - INFO - 开始添加增强时间特征...
+2025-11-27 18:14:20,797 - INFO - 开始增强时间特征，添加调休工作日信息...
+2025-11-27 18:14:20,817 - INFO - 时间特征增强完成，共添加 13 个新特征
+2025-11-27 18:14:20,817 - INFO - 新增特征包括: 调休工作日、实际工作日、实际周末、非工作日等
+2025-11-27 18:14:20,817 - INFO - 数据集中共有 1 个调休工作日 (占比 1.67%)
+2025-11-27 18:14:20,818 - INFO - 基础时间特征添加完成，共添加 -519 个基础时间特征
+2025-11-27 18:14:20,818 - INFO - 执行最终数据验证...
+2025-11-27 18:14:20,824 - INFO - 删除了 0 行包含缺失值或无穷大值的数据...
+2025-11-27 18:14:20,827 - INFO - 数据验证完成，最终数据集大小: 60行, 62列
+2025-11-27 18:14:20,827 - INFO - 最终使用的特征列表 (60个特征):
+2025-11-27 18:14:20,827 - INFO - 数据集大小: 60行, 62列
+2025-11-27 18:14:20,827 - INFO - 开始增强调休工作日特征识别...
+2025-11-27 18:14:20,828 - INFO - 数据集中共有 1 个调休工作日 (占比 1.67%)
+2025-11-27 18:14:20,838 - INFO - 转换前的字符串类型特征: ['target_holiday_name', 'target_related_holiday', 'target_workweek_pattern', 'target_adjustment_day_type', 'target_month_position', 'target_surrounding_workday_pattern', 'target_workday_pattern_detail']
+2025-11-27 18:14:20,845 - INFO - 转换额外的字符串特征: target_holiday_name
+2025-11-27 18:14:20,847 - INFO - 所有字符串类型特征已成功转换为数值型
+2025-11-27 18:14:20,847 - INFO - 调休工作日类型分布:
+2025-11-27 18:14:20,847 - INFO -   - 非调休日: 59 条记录 (98.33%)
+2025-11-27 18:14:20,847 - INFO -   - 节前调休: 1 条记录 (1.67%)
+2025-11-27 18:14:20,847 - INFO - 增强调休工作日特征完成，新增特征包括:
+2025-11-27 18:14:20,847 - INFO -   - 调休日类型（周六/周日）
+2025-11-27 18:14:20,848 - INFO -   - 调休日与节假日的距离
+2025-11-27 18:14:20,848 - INFO -   - 调休日与月初/月末的关系
+2025-11-27 18:14:20,848 - INFO -   - 调休日前后工作日模式细化特征
+2025-11-27 18:14:20,848 - INFO -   - 独热编码表示的类别特征
+2025-11-27 18:14:20,848 - INFO - 开始对调休工作日进行重采样，目标平衡比例: 15.0...
+2025-11-27 18:14:20,848 - INFO - 原始数据: 调休工作日 1 条记录，非调休工作日 59 条记录
+2025-11-27 18:14:20,849 - INFO - 原始调休工作日占比: 1.67%
+2025-11-27 18:14:20,849 - INFO - 移除SMOTE过采样的非数值列: ['target_date', 'captureDate', 'target_holiday_National Day', 'target_holiday_无相关节假日', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_非节假日']
+2025-11-27 18:14:20,849 - WARNING - 调休工作日样本过少(1<5)，无法使用SMOTE方法，将尝试其他方法
+2025-11-27 18:14:20,849 - INFO - 使用简单重复采样方法...
+2025-11-27 18:14:20,853 - INFO - 重采样后: 调休工作日 15 条记录，总记录 74 条
+2025-11-27 18:14:20,853 - INFO - 重采样后调休工作日占比: 20.27%
+2025-11-27 18:14:20,853 - INFO - 调休工作日特征增强和重采样完成，最终数据集大小: 74行
+2025-11-27 18:14:20,853 - INFO - 最终数据集包含 21 个统一特征: ['rooms_target+0', 'rooms_target+1', 'rooms_target+10', 'rooms_target+2', 'rooms_target+3', 'rooms_target+4', 'rooms_target+5', 'rooms_target+6', 'rooms_target+7', 'rooms_target+8', 'rooms_target+9', 'rooms_target-1', 'rooms_target-10', 'rooms_target-2', 'rooms_target-3', 'rooms_target-4', 'rooms_target-5', 'rooms_target-6', 'rooms_target-7', 'rooms_target-8', 'rooms_target-9']
+2025-11-27 18:14:20,853 - INFO -   生成验证集 T+0 的初步预测...
+2025-11-27 18:14:25,518 - INFO -     警告: 1/74 个样本使用回退策略
+2025-11-27 18:14:25,519 - INFO - 
+==================================================
+2025-11-27 18:14:25,519 - INFO - [验证集] 构建统一数据集
+2025-11-27 18:14:25,519 - INFO - ==================================================
+
+2025-11-27 18:14:25,519 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 18:14:25,519 - INFO - 检测到推理模式
+2025-11-27 18:14:25,519 - INFO - 正在准备推理数据，预测未来 0 天...
+2025-11-27 18:14:25,520 - INFO - t+0：查询target_date（captureDate当天）的真实入住量...
+2025-11-27 18:14:25,811 - INFO - 批量查询成功，获取 60/60 条真实入住量数据
+2025-11-27 18:14:25,811 - INFO - t+0，成功获取 60/60 条target_date的真实入住量
+2025-11-27 18:14:25,815 - INFO - 开始添加增强时间特征...
+2025-11-27 18:14:25,822 - INFO - 开始增强时间特征，添加调休工作日信息...
+2025-11-27 18:14:25,842 - INFO - 时间特征增强完成，共添加 13 个新特征
+2025-11-27 18:14:25,842 - INFO - 新增特征包括: 调休工作日、实际工作日、实际周末、非工作日等
+2025-11-27 18:14:25,842 - INFO - 数据集中共有 1 个调休工作日 (占比 1.67%)
+2025-11-27 18:14:25,842 - INFO - 基础时间特征添加完成，共添加 -519 个基础时间特征
+2025-11-27 18:14:25,842 - INFO - 执行最终数据验证...
+2025-11-27 18:14:25,849 - INFO - 删除了 0 行包含缺失值或无穷大值的数据...
+2025-11-27 18:14:25,851 - INFO - 数据验证完成，最终数据集大小: 60行, 62列
+2025-11-27 18:14:25,851 - INFO - 最终使用的特征列表 (60个特征):
+2025-11-27 18:14:25,852 - INFO - 数据集大小: 60行, 62列
+2025-11-27 18:14:25,852 - INFO - [两阶段预测] 添加 y_pred0 到推理数据 (独立数据，不作为特征)...
+2025-11-27 18:14:25,852 - WARNING -   y_pred0 长度 (74) != 样本数 (60)，进行对齐处理
+2025-11-27 18:14:25,852 - INFO -   y_pred0 已截断到 60 个值
+2025-11-27 18:14:25,852 - INFO -   ✅ y_pred0 已添加 (独立数据): min=37.59, max=556.79, mean=217.15
+2025-11-27 18:14:25,853 - INFO -   📌 架构: y_pred0 不作为特征，仅用于最终修正 (y_final = y_pred0 + model.predict(真实特征))
+2025-11-27 18:14:25,853 - INFO - 开始增强调休工作日特征识别...
+2025-11-27 18:14:25,854 - INFO - 数据集中共有 1 个调休工作日 (占比 1.67%)
+2025-11-27 18:14:25,863 - INFO - 转换前的字符串类型特征: ['target_holiday_name', 'target_related_holiday', 'target_workweek_pattern', 'target_adjustment_day_type', 'target_month_position', 'target_surrounding_workday_pattern', 'target_workday_pattern_detail']
+2025-11-27 18:14:25,871 - INFO - 转换额外的字符串特征: target_holiday_name
+2025-11-27 18:14:25,873 - INFO - 所有字符串类型特征已成功转换为数值型
+2025-11-27 18:14:25,873 - INFO - 调休工作日类型分布:
+2025-11-27 18:14:25,873 - INFO -   - 非调休日: 59 条记录 (98.33%)
+2025-11-27 18:14:25,873 - INFO -   - 节前调休: 1 条记录 (1.67%)
+2025-11-27 18:14:25,873 - INFO - 增强调休工作日特征完成，新增特征包括:
+2025-11-27 18:14:25,873 - INFO -   - 调休日类型（周六/周日）
+2025-11-27 18:14:25,873 - INFO -   - 调休日与节假日的距离
+2025-11-27 18:14:25,874 - INFO -   - 调休日与月初/月末的关系
+2025-11-27 18:14:25,874 - INFO -   - 调休日前后工作日模式细化特征
+2025-11-27 18:14:25,874 - INFO -   - 独热编码表示的类别特征
+2025-11-27 18:14:25,874 - INFO - 开始对调休工作日进行重采样，目标平衡比例: 15.0...
+2025-11-27 18:14:25,875 - INFO - 原始数据: 调休工作日 1 条记录，非调休工作日 59 条记录
+2025-11-27 18:14:25,875 - INFO - 原始调休工作日占比: 1.67%
+2025-11-27 18:14:25,876 - INFO - 移除SMOTE过采样的非数值列: ['target_date', 'captureDate', 'target_holiday_National Day', 'target_holiday_无相关节假日', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_非节假日']
+2025-11-27 18:14:25,876 - WARNING - 调休工作日样本过少(1<5)，无法使用SMOTE方法，将尝试其他方法
+2025-11-27 18:14:25,876 - INFO - 使用简单重复采样方法...
+2025-11-27 18:14:25,879 - INFO - 重采样后: 调休工作日 15 条记录，总记录 74 条
+2025-11-27 18:14:25,879 - INFO - 重采样后调休工作日占比: 20.27%
+2025-11-27 18:14:25,879 - INFO - 调休工作日特征增强和重采样完成，最终数据集大小: 74行
+2025-11-27 18:14:25,880 - INFO - 最终数据集包含 21 个统一特征: ['rooms_target+0', 'rooms_target+1', 'rooms_target+10', 'rooms_target+2', 'rooms_target+3', 'rooms_target+4', 'rooms_target+5', 'rooms_target+6', 'rooms_target+7', 'rooms_target+8', 'rooms_target+9', 'rooms_target-1', 'rooms_target-10', 'rooms_target-2', 'rooms_target-3', 'rooms_target-4', 'rooms_target-5', 'rooms_target-6', 'rooms_target-7', 'rooms_target-8', 'rooms_target-9']
+2025-11-27 18:14:25,880 - INFO - 验证集统一数据构建完成，总样本数: 74
+2025-11-27 18:14:25,880 - INFO - 开始进行统一模型验证集评估...
+2025-11-27 18:14:25,880 - INFO - 已读取特征顺序文件: D:\AlgoScheduler\algo_new\exp_20251127_181357\models\_feature_order
+2025-11-27 18:14:25,880 - INFO - 保存的特征顺序共 57 个特征
+2025-11-27 18:14:25,881 - INFO - 已加载y_scaler: D:\AlgoScheduler\algo_new\exp_20251127_181357\models\y_scaler_1_CNN.pkl
+2025-11-27 18:14:25,881 - INFO - 开始特征预处理...
+2025-11-27 18:14:25,882 - WARNING - 警告: 删除剩余的非数值特征: ['target_holiday_National Day', 'target_holiday_无相关节假日', 'target_workweek_长工作周', 'target_workweek_非调休工作日', 'target_adj_day_周日调休', 'target_adj_day_非调休工作日', 'target_month_pos_月末调休', 'target_month_pos_非调休工作日', 'target_holiday_name_非节假日']
+2025-11-27 18:14:25,882 - INFO - 训练特征列: ['rooms_target-3', 'rooms_target+5', 'rooms_target+2', 'rooms_target+3', 'rooms_target-7', 'prediction_days', 'rooms_target+6', 'rooms_target+8', 'rooms_target+0', 'rooms_target-9', 'rooms_target+7', 'rooms_target+1', 'rooms_target-1', 'rooms_target+4', 'rooms_target+9', 'rooms_target-5', 'rooms_target-8', 'rooms_target-6', 'rooms_target-4', 'rooms_target+10', 'rooms_target-10', 'rooms_target-2', 'target_weekday', 'target_month', 'target_day', 'target_quarter', 'target_year', 'target_is_weekend', 'target_day_of_year', 'target_week_of_year', 'target_season', 'target_is_month_start', 'target_is_month_end', 'target_is_quarter_start', 'target_is_quarter_end', 'target_is_year_start', 'target_is_year_end', 'target_month_sin', 'target_month_cos', 'target_day_sin', 'target_day_cos', 'target_weekday_sin', 'target_weekday_cos', 'target_dayofyear_sin', 'target_dayofyear_cos', 'target_is_adjustment_workday', 'target_is_actual_workday', 'target_is_actual_weekend', 'target_is_non_workday', 'target_is_day_before_holiday', 'target_is_day_after_holiday', 'target_holiday_span', 'target_is_pre_holiday_adjustment', 'target_is_post_holiday_adjustment', 'target_consecutive_workdays', 'target_consecutive_rest_days', 'target_holiday_code', 'days_between', 'y_pred0', 'target_days_to_closest_holiday', 'target_adjustment_is_sunday', 'target_adjustment_is_saturday', 'target_adjustment_type', 'target_consecutive_holidays', 'target_adjustment_month_start', 'target_adjustment_month_end', 'target_related_holiday_code', 'target_workweek_pattern_code', 'target_pre_days_workday_count', 'target_post_days_workday_count', 'target_pre_days_holiday_count', 'target_post_days_holiday_count', 'target_pre_continuous_workdays', 'target_post_continuous_workdays', 'target_surrounding_pattern_code', 'target_adjustment_day_type_code', 'target_month_position_code', 'target_is_adjustment_in_pattern', 'target_holiday_name_code']
+2025-11-27 18:14:25,883 - INFO - 特征形状: (74, 79), 目标变量形状: (74,)
+2025-11-27 18:14:25,884 - INFO - 开始根据保存的特征顺序对齐验证数据...
+2025-11-27 18:14:25,884 - WARNING - 验证集缺少以下特征，将用0填充: {'sample_weight'}
+2025-11-27 18:14:25,884 - WARNING - 验证集多出以下特征，将删除: {'rooms_target-3', 'rooms_target+5', 'rooms_target+2', 'rooms_target+3', 'rooms_target-7', 'rooms_target+6', 'rooms_target+8', 'rooms_target+0', 'rooms_target-9', 'rooms_target+7', 'rooms_target+1', 'rooms_target-1', 'rooms_target+4', 'rooms_target+9', 'rooms_target-5', 'rooms_target-8', 'rooms_target-6', 'rooms_target-4', 'y_pred0', 'rooms_target+10', 'rooms_target-10', 'rooms_target-2'}
+2025-11-27 18:14:25,885 - INFO - 验证数据特征对齐完成
+2025-11-27 18:14:25,885 - INFO - 开始进行特征标准化...
+2025-11-27 18:14:25,988 - INFO - 使用现有缩放器进行特征转换
+2025-11-27 18:14:25,989 - INFO - 特征标准化完成
+2025-11-27 18:14:25,989 - INFO - 预处理完成 - 特征形状: (74, 57)
+2025-11-27 18:14:25,989 - INFO - 开始进行模型预测...
+2025-11-27 18:14:26,101 - INFO - 模型预测完成
+2025-11-27 18:14:26,101 - WARNING - 未加载y_scaler，直接使用标准化残差
+2025-11-27 18:14:26,101 - INFO - 📊 [诊断] 仅使用 y_pred0 的 MAE: 131.8753
+2025-11-27 18:14:26,102 - INFO - 🔍 [自适应学习] 开始搜索最优残差放大倍数...
+2025-11-27 18:14:26,103 - INFO - ✅ [自适应学习] 最优全局残差放大倍数: 5.0x, MAE=126.8445
+2025-11-27 18:14:26,103 - INFO - 🎯 [逐样本自适应] 根据预测误差分级调整放大倍数:
+2025-11-27 18:14:26,104 - INFO -    - 极低误差 (<71.8): 8个, boost=3.5x
+2025-11-27 18:14:26,104 - INFO -    - 低误差 (71.8-94.9): 5个, boost=4.5x
+2025-11-27 18:14:26,104 - INFO -    - 中误差 (94.9-142.5): 31个, boost=5.0x
+2025-11-27 18:14:26,104 - INFO -    - 高误差 (142.5-182.0): 19个, boost=10.0x
+2025-11-27 18:14:26,104 - INFO -    - 极高误差 (182.0-243.1): 7个, boost=15.0x
+2025-11-27 18:14:26,104 - INFO -    - 超极端误差 (>243.1): 4个, boost=25.0x
+2025-11-27 18:14:26,105 - INFO - 📅 [近期预测衰减] 根据预测天数动态调整:
+2025-11-27 18:14:26,106 - INFO -    - t+0（当天/occ）: 74个, 系数=1.0x
+2025-11-27 18:14:26,106 - INFO -    - t+1到t+5: 0个, 系数=0.65x
+2025-11-27 18:14:26,106 - INFO -    - t+6到t+10: 0个, 系数=0.85x
+2025-11-27 18:14:26,106 - INFO -    - t+11到t+15: 0个, 系数=0.95x
+2025-11-27 18:14:26,106 - INFO -    - t+16及以后: 0个, 系数=0.95x
+2025-11-27 18:14:26,106 - INFO -    - 最终boost范围: [3.5x, 25.0x]
+2025-11-27 18:14:26,106 - INFO - 🎯 [智能修正] 基于 y_pred0 vs y_true 关系调整残差方向:
+2025-11-27 18:14:26,107 - INFO -    - 需要向下修正: 1 个 (1.4%)
+2025-11-27 18:14:26,107 - INFO -    - 需要向上修正: 72 个 (97.3%)
+2025-11-27 18:14:26,107 - INFO -    - 残差原始幅度: [1.59, 6.62]
+2025-11-27 18:14:26,107 - INFO -    - 残差自适应放大后: [6.69, 72.39]
+2025-11-27 18:14:26,107 - INFO - ✅ [两阶段预测] 应用最终修正: y_final = y_pred0 + intelligent_residual × 0.25
+2025-11-27 18:14:26,107 - INFO -    - y_pred0 范围: [37.59, 556.79], mean=198.23
+2025-11-27 18:14:26,107 - INFO -    - residual (调整后) 范围: [-15.38, 72.39], mean=27.80
+2025-11-27 18:14:26,107 - INFO -    - residual (×0.25) 范围: [-3.84, 18.10], mean=6.95
+2025-11-27 18:14:26,107 - INFO -    - y_final (修正前) 范围: [42.93, 552.95], mean=205.18
+2025-11-27 18:14:26,108 - INFO -    ✅ 修正有效: MAE从131.8753降低到124.8221 (改进5.3%)
+2025-11-27 18:14:26,109 - INFO -    🔧 [最终截断] 将 1 个值 > 536 截断到 536 (y_pred0 上限已放大到 600)
+2025-11-27 18:14:26,109 - INFO -    - y_final (边界约束后) 范围: [42.93, 536.00], mean=204.95
+2025-11-27 18:14:26,114 - INFO - 验证集真实值与预测值明细已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\validation_pred_vs_true.csv
+2025-11-27 18:14:26,115 - INFO - 
+==================================================
+验证集整体评估指标:
+==================================================
+2025-11-27 18:14:26,115 - INFO -   - MAE (平均绝对误差): 124.5931
+2025-11-27 18:14:26,115 - INFO -   - RMSE (均方根误差): 135.7235
+2025-11-27 18:14:26,115 - INFO -   - R² (决定系数): -0.0991
+2025-11-27 18:14:26,115 - INFO -   - 房间占比准确率: 0.7676
+2025-11-27 18:14:26,115 - INFO - ==================================================
+
+2025-11-27 18:14:26,116 - INFO - 
+按预测天数分层验证结果:
+2025-11-27 18:14:26,117 - INFO - T+0 验证指标 (样本数: 74):
+2025-11-27 18:14:26,117 - INFO -   - MAE: 124.5931, RMSE: 135.7235, R²: -0.0991
+2025-11-27 18:14:26,117 - INFO -   - 房间占比准确率: 0.7676
+2025-11-27 18:14:26,119 - INFO - 分层验证结果已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\validation_results.csv
+2025-11-27 18:14:26,120 - INFO - 整体验证指标已保存到 D:\AlgoScheduler\algo_new\exp_20251127_181357\overall_validation_metrics.csv
+2025-11-27 18:14:26,121 - INFO - 
+==================================================
+2025-11-27 18:14:26,121 - INFO - 验证集评估完成
+2025-11-27 18:14:26,121 - INFO - ==================================================
+
+2025-11-27 18:14:26,121 - INFO - 
+==================================================
+2025-11-27 18:14:26,121 - INFO - 开始在测试集（最后60天）上进行最终评估
+2025-11-27 18:14:26,121 - INFO - ==================================================
+
+2025-11-27 18:14:26,121 - INFO - 开始加载数据文件: C:\Users\admin\Desktop\hotel_ota_data.xlsx
+2025-11-27 18:14:29,084 - INFO - 从默认工作表加载数据
+2025-11-27 18:14:29,110 - INFO - 过滤 hotel_id=1 的数据: 60981 行 -> 46932 行
+2025-11-27 18:14:29,110 - INFO - 原始数据加载完成，共 46932 行记录
+2025-11-27 18:14:29,110 - INFO - 数据时间范围: 2024-11-26 00:00:00 到 2025-11-26 00:00:00
+2025-11-27 18:14:29,114 - INFO - 数据三分划分 (基于split_date=2025-10-01, 验证集60天):
+2025-11-27 18:14:29,115 - INFO -   - 训练集: 35452 行
+2025-11-27 18:14:29,115 - INFO -     时间范围: 2024-11-26 00:00:00 到 2025-08-01 00:00:00
+2025-11-27 18:14:29,115 - INFO -     实际覆盖天数: 249 天
+2025-11-27 18:14:29,115 - INFO -   - 验证集: 7250 行 (split_date前60天)
+2025-11-27 18:14:29,116 - INFO -     时间范围: 2025-08-02 00:00:00 到 2025-09-30 00:00:00
+2025-11-27 18:14:29,116 - INFO -     实际覆盖天数: 60 天
+2025-11-27 18:14:29,116 - INFO -   - 测试集: 4230 行 (split_date及以后所有数据)
+2025-11-27 18:14:29,116 - INFO -     时间范围: 2025-10-01 00:00:00 到 2025-11-26 00:00:00
+2025-11-27 18:14:29,116 - INFO -     实际覆盖天数: 57 天
+2025-11-27 18:14:29,116 - INFO - 返回测试集数据
+2025-11-27 18:14:29,117 - INFO - 测试集加载成功，共 4230 行记录
+2025-11-27 18:14:29,117 - INFO - 正在进行特征工程...
+2025-11-27 18:14:29,121 - INFO - 特征工程完成，生成 100 个特征
+2025-11-27 18:14:29,124 - INFO - 生成了 100 个房间入住特征
+2025-11-27 18:14:29,129 - INFO - 生成了 100 个房间离店特征
+2025-11-27 18:14:29,130 - INFO - [提示] t+0预测将在数据准备阶段查询target_date（captureDate当天）的真实入住量
+2025-11-27 18:14:29,131 - INFO - 添加入住和离店的复合特征...
+2025-11-27 18:14:29,132 - WARNING - roomArrivals_0包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,135 - WARNING - roomArrivals_1包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,139 - WARNING - roomArrivals_2包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,141 - WARNING - roomArrivals_3包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,146 - WARNING - roomArrivals_4包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,149 - WARNING - roomArrivals_5包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,152 - WARNING - roomArrivals_6包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,155 - WARNING - roomArrivals_7包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,158 - WARNING - roomArrivals_8包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,161 - WARNING - roomArrivals_9包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,166 - WARNING - roomArrivals_10包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,169 - WARNING - roomArrivals_11包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,172 - WARNING - roomArrivals_12包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,175 - WARNING - roomArrivals_13包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,179 - WARNING - roomArrivals_14包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,182 - WARNING - roomArrivals_15包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,186 - WARNING - roomArrivals_16包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,189 - WARNING - roomArrivals_17包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,192 - WARNING - roomArrivals_18包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,196 - WARNING - roomArrivals_19包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,199 - WARNING - roomArrivals_20包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,202 - WARNING - roomArrivals_21包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,205 - WARNING - roomArrivals_22包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,209 - WARNING - roomArrivals_23包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,212 - WARNING - roomArrivals_24包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,215 - WARNING - roomArrivals_25包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,218 - WARNING - roomArrivals_26包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,222 - WARNING - roomArrivals_27包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,225 - WARNING - roomArrivals_28包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,229 - WARNING - roomArrivals_29包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,232 - WARNING - roomArrivals_30包含0值，将被替换为1以避免除零错误
+2025-11-27 18:14:29,234 - INFO - 添加了 124 个入住和离店复合特征
+2025-11-27 18:14:29,234 - INFO - 
+==================================================
+2025-11-27 18:14:29,234 - INFO - [测试集] 生成初步预测 y_pred0
+2025-11-27 18:14:29,234 - INFO - ==================================================
+
+2025-11-27 18:14:29,234 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 18:14:29,234 - INFO - 检测到推理模式
+2025-11-27 18:14:29,234 - INFO - 正在准备推理数据，预测未来 0 天...
+2025-11-27 18:14:29,235 - INFO - t+0：查询target_date（captureDate当天）的真实入住量...
+2025-11-27 18:14:29,543 - INFO - 批量查询成功，获取 57/57 条真实入住量数据
+2025-11-27 18:14:29,544 - INFO - t+0，成功获取 57/57 条target_date的真实入住量
+2025-11-27 18:14:29,547 - INFO - 开始添加增强时间特征...
+2025-11-27 18:14:29,553 - INFO - 开始增强时间特征，添加调休工作日信息...
+2025-11-27 18:14:29,574 - INFO - 时间特征增强完成，共添加 13 个新特征
+2025-11-27 18:14:29,574 - INFO - 新增特征包括: 调休工作日、实际工作日、实际周末、非工作日等
+2025-11-27 18:14:29,574 - INFO - 数据集中共有 1 个调休工作日 (占比 1.75%)
+2025-11-27 18:14:29,575 - INFO - 基础时间特征添加完成，共添加 -360 个基础时间特征
+2025-11-27 18:14:29,575 - INFO - 执行最终数据验证...
+2025-11-27 18:14:29,581 - INFO - 删除了 0 行包含缺失值或无穷大值的数据...
+2025-11-27 18:14:29,583 - INFO - 数据验证完成，最终数据集大小: 57行, 62列
+2025-11-27 18:14:29,583 - INFO - 最终使用的特征列表 (60个特征):
+2025-11-27 18:14:29,583 - INFO - 数据集大小: 57行, 62列
+2025-11-27 18:14:29,583 - INFO - 开始增强调休工作日特征识别...
+2025-11-27 18:14:29,584 - INFO - 数据集中共有 1 个调休工作日 (占比 1.75%)
+2025-11-27 18:14:29,593 - INFO - 转换前的字符串类型特征: ['target_holiday_name', 'target_related_holiday', 'target_workweek_pattern', 'target_adjustment_day_type', 'target_month_position', 'target_surrounding_workday_pattern', 'target_workday_pattern_detail']
+2025-11-27 18:14:29,601 - INFO - 转换额外的字符串特征: target_holiday_name
+2025-11-27 18:14:29,602 - INFO - 所有字符串类型特征已成功转换为数值型
+2025-11-27 18:14:29,602 - INFO - 调休工作日类型分布:
+2025-11-27 18:14:29,602 - INFO -   - 非调休日: 56 条记录 (98.25%)
+2025-11-27 18:14:29,602 - INFO -   - 节前调休: 1 条记录 (1.75%)
+2025-11-27 18:14:29,602 - INFO - 增强调休工作日特征完成，新增特征包括:
+2025-11-27 18:14:29,603 - INFO -   - 调休日类型（周六/周日）
+2025-11-27 18:14:29,603 - INFO -   - 调休日与节假日的距离
+2025-11-27 18:14:29,603 - INFO -   - 调休日与月初/月末的关系
+2025-11-27 18:14:29,603 - INFO -   - 调休日前后工作日模式细化特征
+2025-11-27 18:14:29,603 - INFO -   - 独热编码表示的类别特征
+2025-11-27 18:14:29,603 - INFO - 开始对调休工作日进行重采样，目标平衡比例: 15.0...
+2025-11-27 18:14:29,604 - INFO - 原始数据: 调休工作日 1 条记录，非调休工作日 56 条记录
+2025-11-27 18:14:29,604 - INFO - 原始调休工作日占比: 1.75%
+2025-11-27 18:14:29,604 - INFO - 移除SMOTE过采样的非数值列: ['target_date', 'captureDate', 'target_holiday_National Day', 'target_holiday_无相关节假日', 'target_workweek_短工作周', 'target_workweek_非调休工作日', 'target_adj_day_周六调休', 'target_adj_day_非调休工作日', 'target_month_pos_月中调休', 'target_month_pos_非调休工作日', 'target_holiday_name_Mid-autumn Festival', 'target_holiday_name_National Day', 'target_holiday_name_非节假日']
+2025-11-27 18:14:29,604 - WARNING - 调休工作日样本过少(1<5)，无法使用SMOTE方法，将尝试其他方法
+2025-11-27 18:14:29,604 - INFO - 使用简单重复采样方法...
+2025-11-27 18:14:29,608 - INFO - 重采样后: 调休工作日 15 条记录，总记录 71 条
+2025-11-27 18:14:29,608 - INFO - 重采样后调休工作日占比: 21.13%
+2025-11-27 18:14:29,608 - INFO - 调休工作日特征增强和重采样完成，最终数据集大小: 71行
+2025-11-27 18:14:29,608 - INFO - 最终数据集包含 21 个统一特征: ['rooms_target+0', 'rooms_target+1', 'rooms_target+10', 'rooms_target+2', 'rooms_target+3', 'rooms_target+4', 'rooms_target+5', 'rooms_target+6', 'rooms_target+7', 'rooms_target+8', 'rooms_target+9', 'rooms_target-1', 'rooms_target-10', 'rooms_target-2', 'rooms_target-3', 'rooms_target-4', 'rooms_target-5', 'rooms_target-6', 'rooms_target-7', 'rooms_target-8', 'rooms_target-9']
+2025-11-27 18:14:29,608 - INFO -   生成测试集 T+0 的初步预测...
+2025-11-27 18:14:29,609 - INFO -     [测试集调试] 样本0: captureDate=2025-10-01, target_date=2025-10-01, T=0
+2025-11-27 18:14:29,609 - INFO -     [测试集调试] pred_value=None, y_true=522
+2025-11-27 18:14:29,610 - INFO -     [测试集调试] ⚠️ expInitial返回None
+2025-11-27 18:14:29,611 - INFO -     [测试集调试] ⚠️ 没有历史OTB数据（occupancyDate=2025-10-01, captureDate<2025-10-01）
+2025-11-27 18:14:29,613 - INFO -     [测试集调试] 样本1: captureDate=2025-10-02, target_date=2025-10-02, T=0
+2025-11-27 18:14:29,613 - INFO -     [测试集调试] pred_value=376.0, y_true=519
+2025-11-27 18:14:29,613 - INFO -     [测试集调试] expInitial拟合成功，预测值=376.00
+2025-11-27 18:14:29,614 - INFO -     [测试集调试] 历史OTB数据（最后5条）:
+2025-11-27 18:14:29,615 - INFO -            captureDate=2025-10-01, roomsSold=376
+2025-11-27 18:14:29,615 - INFO -     [测试集调试] 最后历史OTB（2025-10-01）: 376
+2025-11-27 18:14:29,615 - INFO -     [测试集调试] 预测 vs 最后OTB: 376.00 vs 376 (差=0.00)
+2025-11-27 18:14:29,617 - INFO -     [测试集调试] 样本2: captureDate=2025-10-03, target_date=2025-10-03, T=0
+2025-11-27 18:14:29,617 - INFO -     [测试集调试] pred_value=390.5, y_true=522
+2025-11-27 18:14:29,617 - INFO -     [测试集调试] expInitial拟合成功，预测值=390.50
+2025-11-27 18:14:29,618 - INFO -     [测试集调试] 历史OTB数据（最后5条）:
+2025-11-27 18:14:29,618 - INFO -            captureDate=2025-10-01, roomsSold=368
+2025-11-27 18:14:29,618 - INFO -            captureDate=2025-10-02, roomsSold=413
+2025-11-27 18:14:29,618 - INFO -     [测试集调试] 最后历史OTB（2025-10-02）: 413
+2025-11-27 18:14:29,619 - INFO -     [测试集调试] 预测 vs 最后OTB: 390.50 vs 413 (差=-22.50)

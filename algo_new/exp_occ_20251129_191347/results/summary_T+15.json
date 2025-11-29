@@ -1,0 +1,14 @@
+{
+  "prediction_days": 15,
+  "total_samples": 393,
+  "test_samples": 79,
+  "mae_pred0": 109.08999638975406,
+  "mae_final": 79.2930548333336,
+  "rmse_final": 98.09506342008396,
+  "improvement_pct": 27.31409161474594,
+  "accuracy": 0.8520651962064671,
+  "y_true_mean": 376.323155216285,
+  "y_true_std": 126.12641543286176,
+  "y_final_mean": 383.2713019202529,
+  "y_final_std": 66.93695592791222
+}

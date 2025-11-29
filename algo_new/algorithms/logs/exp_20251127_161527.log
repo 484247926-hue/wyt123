@@ -1,0 +1,65 @@
+2025-11-27 16:15:27,414 - INFO - 创建实验目录: D:\AlgoScheduler\algo_new\exp_20251127_161527
+2025-11-27 16:15:27,415 - INFO - 正在进行特征工程...
+2025-11-27 16:15:27,434 - INFO - 特征工程完成，生成 366 个特征
+2025-11-27 16:15:27,451 - INFO - 生成了 366 个房间入住特征
+2025-11-27 16:15:27,467 - INFO - 生成了 366 个房间离店特征
+2025-11-27 16:15:27,476 - INFO - 添加入住和离店的复合特征...
+2025-11-27 16:15:27,486 - WARNING - roomArrivals_0包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,504 - WARNING - roomArrivals_1包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,523 - WARNING - roomArrivals_2包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,542 - WARNING - roomArrivals_3包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,564 - WARNING - roomArrivals_4包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,582 - WARNING - roomArrivals_5包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,604 - WARNING - roomArrivals_6包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,630 - WARNING - roomArrivals_7包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,654 - WARNING - roomArrivals_8包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,682 - WARNING - roomArrivals_9包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,706 - WARNING - roomArrivals_10包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,724 - WARNING - roomArrivals_11包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,761 - WARNING - roomArrivals_12包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,791 - WARNING - roomArrivals_13包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,818 - WARNING - roomArrivals_14包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,845 - WARNING - roomArrivals_15包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,864 - WARNING - roomArrivals_16包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,893 - WARNING - roomArrivals_17包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,917 - WARNING - roomArrivals_18包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,940 - WARNING - roomArrivals_19包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,964 - WARNING - roomArrivals_20包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:27,986 - WARNING - roomArrivals_21包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,011 - WARNING - roomArrivals_22包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,035 - WARNING - roomArrivals_23包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,063 - WARNING - roomArrivals_24包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,091 - WARNING - roomArrivals_25包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,112 - WARNING - roomArrivals_26包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,132 - WARNING - roomArrivals_27包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,156 - WARNING - roomArrivals_28包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,180 - WARNING - roomArrivals_29包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,208 - WARNING - roomArrivals_30包含0值，将被替换为1以避免除零错误
+2025-11-27 16:15:28,224 - INFO - 添加了 124 个入住和离店复合特征
+2025-11-27 16:15:28,224 - INFO - 将添加调休工作日特征并进行重采样，以提高调休日在模型中的重要性
+2025-11-27 16:15:28,509 - INFO - 特征数据已保存至: D:\AlgoScheduler\algo_new\exp_20251127_161527\features\feature_data.csv
+2025-11-27 16:15:28,510 - INFO - 
+==================================================
+2025-11-27 16:15:28,511 - INFO - 开始构建统一模型训练数据集
+2025-11-27 16:15:28,511 - INFO - ==================================================
+
+2025-11-27 16:15:28,512 - INFO - 
+==================================================
+2025-11-27 16:15:28,512 - INFO - [两阶段预测] 步骤1: 生成初步预测 y_pred0
+2025-11-27 16:15:28,513 - INFO - ==================================================
+
+2025-11-27 16:15:28,513 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 16:15:28,513 - INFO - 检测到训练模式
+2025-11-27 16:15:28,513 - INFO - 正在准备训练数据，预测未来 0 天...
+2025-11-27 16:16:47,932 - INFO - t+0训练，成功获取 229 条真实入住量数据
+2025-11-27 16:16:47,943 - ERROR - 实验过程中发生错误: local variable 'selected_features' referenced before assignment
+2025-11-27 16:16:47,944 - ERROR - Traceback (most recent call last):
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb1到3 copy.py", line 5995, in main
+    temp_data = prepare_training_data_with_enhanced_adjustments(
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb1到3 copy.py", line 2414, in prepare_training_data_with_enhanced_adjustments
+    features_df = prepare_training_data(df, prediction_days, logger, y_pred0=y_pred0)
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb1到3 copy.py", line 1703, in prepare_training_data
+    selected_features = list(set(selected_features))  # 去重
+UnboundLocalError: local variable 'selected_features' referenced before assignment
+
+2025-11-27 16:16:47,947 - INFO - 实验结束，总耗时: 86.81 秒

@@ -1,0 +1,114 @@
+2025-11-27 16:05:08,684 - INFO - 创建实验目录: D:\AlgoScheduler\algo_new\exp_20251127_160508
+2025-11-27 16:05:08,685 - INFO - 正在进行特征工程...
+2025-11-27 16:05:08,705 - INFO - 特征工程完成，生成 366 个特征
+2025-11-27 16:05:08,721 - INFO - 生成了 366 个房间入住特征
+2025-11-27 16:05:08,737 - INFO - 生成了 366 个房间离店特征
+2025-11-27 16:05:08,745 - INFO - 添加入住和离店的复合特征...
+2025-11-27 16:05:08,760 - WARNING - roomArrivals_0包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,786 - WARNING - roomArrivals_1包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,817 - WARNING - roomArrivals_2包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,837 - WARNING - roomArrivals_3包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,858 - WARNING - roomArrivals_4包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,882 - WARNING - roomArrivals_5包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,905 - WARNING - roomArrivals_6包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,922 - WARNING - roomArrivals_7包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,944 - WARNING - roomArrivals_8包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,969 - WARNING - roomArrivals_9包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:08,991 - WARNING - roomArrivals_10包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,014 - WARNING - roomArrivals_11包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,036 - WARNING - roomArrivals_12包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,056 - WARNING - roomArrivals_13包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,079 - WARNING - roomArrivals_14包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,098 - WARNING - roomArrivals_15包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,116 - WARNING - roomArrivals_16包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,136 - WARNING - roomArrivals_17包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,161 - WARNING - roomArrivals_18包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,178 - WARNING - roomArrivals_19包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,199 - WARNING - roomArrivals_20包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,221 - WARNING - roomArrivals_21包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,244 - WARNING - roomArrivals_22包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,264 - WARNING - roomArrivals_23包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,288 - WARNING - roomArrivals_24包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,313 - WARNING - roomArrivals_25包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,335 - WARNING - roomArrivals_26包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,364 - WARNING - roomArrivals_27包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,388 - WARNING - roomArrivals_28包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,409 - WARNING - roomArrivals_29包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,436 - WARNING - roomArrivals_30包含0值，将被替换为1以避免除零错误
+2025-11-27 16:05:09,453 - INFO - 添加了 124 个入住和离店复合特征
+2025-11-27 16:05:09,454 - INFO - 将添加调休工作日特征并进行重采样，以提高调休日在模型中的重要性
+2025-11-27 16:05:09,675 - INFO - 特征数据已保存至: D:\AlgoScheduler\algo_new\exp_20251127_160508\features\feature_data.csv
+2025-11-27 16:05:09,676 - INFO - 
+==================================================
+2025-11-27 16:05:09,676 - INFO - 开始构建统一模型训练数据集
+2025-11-27 16:05:09,677 - INFO - ==================================================
+
+2025-11-27 16:05:09,678 - INFO - 
+==================================================
+2025-11-27 16:05:09,679 - INFO - [两阶段预测] 步骤1: 生成初步预测 y_pred0
+2025-11-27 16:05:09,680 - INFO - ==================================================
+
+2025-11-27 16:05:09,680 - INFO - 正在准备统一特征的训练数据，预测未来 0 天...
+2025-11-27 16:05:09,680 - INFO - 检测到训练模式
+2025-11-27 16:05:09,680 - INFO - 正在准备训练数据，预测未来 0 天...
+2025-11-27 16:05:13,932 - WARNING - 查询room_occupied失败 (target_date=2024-11-26): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:18,010 - WARNING - 查询room_occupied失败 (target_date=2024-11-27): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:22,104 - WARNING - 查询room_occupied失败 (target_date=2024-11-28): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:26,220 - WARNING - 查询room_occupied失败 (target_date=2024-11-29): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:30,312 - WARNING - 查询room_occupied失败 (target_date=2024-11-30): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:34,417 - WARNING - 查询room_occupied失败 (target_date=2024-12-01): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:38,514 - WARNING - 查询room_occupied失败 (target_date=2024-12-02): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:42,616 - WARNING - 查询room_occupied失败 (target_date=2024-12-03): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:46,730 - WARNING - 查询room_occupied失败 (target_date=2024-12-04): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:50,811 - WARNING - 查询room_occupied失败 (target_date=2024-12-05): (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-27 16:05:54,902 - INFO - 实验结束，总耗时: 52.07 秒

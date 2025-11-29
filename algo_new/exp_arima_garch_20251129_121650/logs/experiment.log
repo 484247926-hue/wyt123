@@ -1,0 +1,24 @@
+2025-11-29 12:16:50,358 - INFO - 实验目录创建: D:\AlgoScheduler\algo_new\exp_arima_garch_20251129_121650
+2025-11-29 12:16:50,358 - INFO - ==================================================
+2025-11-29 12:16:50,358 - INFO - ARIMA+GARCH 时间序列预测系统
+2025-11-29 12:16:50,359 - INFO - ==================================================
+2025-11-29 12:16:54,143 - INFO - 成功加载数据文件: C:\Users\admin\Desktop\hotel_ota_data.xlsx
+2025-11-29 12:16:54,173 - INFO - 训练集数据: 26428 条记录 (occupancyDate < 2025-10-01)
+2025-11-29 12:16:54,173 - INFO - 
+开始特征工程...
+2025-11-29 12:16:54,175 - INFO - 开始构建时间序列特征...
+2025-11-29 12:16:54,197 - INFO -   添加基础时间特征完成
+2025-11-29 12:16:54,219 - ERROR - 实验过程中发生错误: 'Column not found: ADR'
+2025-11-29 12:16:54,224 - ERROR - Traceback (most recent call last):
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb_arima_garch.py", line 787, in main
+    features = feature_engineer.create_features(df)
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb_arima_garch.py", line 136, in create_features
+    features = self._add_lag_features(features)
+  File "d:\AlgoScheduler\algo_new\AlgoScheduler\algorithm_otb_arima_garch.py", line 203, in _add_lag_features
+    hotel_df[f'ADR_lag_{lag}'] = hotel_df.groupby('occupancyDate')['ADR'].shift(lag)
+  File "D:\anaconda3\envs\pytorch\lib\site-packages\pandas\core\groupby\generic.py", line 1964, in __getitem__
+    return super().__getitem__(key)
+  File "D:\anaconda3\envs\pytorch\lib\site-packages\pandas\core\base.py", line 244, in __getitem__
+    raise KeyError(f"Column not found: {key}")
+KeyError: 'Column not found: ADR'
+
